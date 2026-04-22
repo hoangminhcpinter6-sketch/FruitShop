@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/OrderDetail.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/Review.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/User.java</file>
+            <file>file:/D:/prj/project/FruitShop/web/WEB-INF/web.xml</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/Store.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/Order.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/Cart.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/controller/ProductController.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/dal/UserDAO.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/model/Product.java</file>
+            <file>file:/D:/prj/project/FruitShop/web/WEB-INF/ConnectDB.properties</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/controller/AdminController.java</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/controller/HomeController.java</file>
+            <file>file:/D:/prj/project/FruitShop/web/view/product/list.jsp</file>
+            <file>file:/D:/prj/project/FruitShop/src/java/service/CartService.java</file>
+        </group>
+    </open-files>
+</project-private>
